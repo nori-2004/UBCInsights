@@ -1,0 +1,47 @@
+{
+	"title": "options missing columns",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"OR": [
+						{
+							"IS": {
+								"sections_dept": "cpsc"
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "math"
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "chem"
+							}
+						}
+					]
+				},
+				{
+					"OR": [
+						{
+							"GT": {
+								"sections_avg": 95
+							}
+						},
+						{
+							"EQ": {
+								"sections_year": 2015
+							}
+						}
+					]
+				}
+			]
+		},
+		"OPTIONS": {
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

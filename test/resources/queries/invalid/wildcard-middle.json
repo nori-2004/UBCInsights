@@ -1,0 +1,9 @@
+{
+	"title": "IS with middle star is invalid",
+	"errorExpected": true,
+	"input": {
+		"WHERE": { "IS": { "sections_dept": "c*sc" } },
+		"OPTIONS": { "COLUMNS": ["sections_dept"] }
+	},
+	"expected": "InsightError"
+}

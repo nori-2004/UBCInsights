@@ -1,0 +1,9 @@
+{
+	"title": "too large: WHERE {} with uuid",
+	"errorExpected": true,
+	"input": {
+		"WHERE": {},
+		"OPTIONS": { "COLUMNS": ["sections_uuid"] }
+	},
+	"expected": "ResultTooLargeError"
+}

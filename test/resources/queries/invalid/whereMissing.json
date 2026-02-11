@@ -1,0 +1,10 @@
+{
+	"title": "where missing",
+	"input": {
+		"OPTIONS": {
+			"COLUMNS": ["sections_uuid"]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

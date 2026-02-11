@@ -1,0 +1,53 @@
+{
+	"title": "avg >97",
+	"input": {
+		"WHERE": { "GT": { "sections_avg": 97 } },
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_avg", "sections_uuid"],
+			"ORDER": "sections_uuid"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"sections_avg": 97.25,
+			"sections_uuid": "32014"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 97.25,
+			"sections_uuid": "32015"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 99.78,
+			"sections_uuid": "5373"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 99.78,
+			"sections_uuid": "5374"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 97.48,
+			"sections_uuid": "73165"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 97.48,
+			"sections_uuid": "73166"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 97.09,
+			"sections_uuid": "73173"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 97.09,
+			"sections_uuid": "73174"
+		}
+	]
+}

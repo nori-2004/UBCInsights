@@ -1,0 +1,15 @@
+{
+	"title": "lt on string field",
+	"input": {
+		"WHERE": {
+			"LT": {
+				"sections_dept": 100
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_uuid"]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

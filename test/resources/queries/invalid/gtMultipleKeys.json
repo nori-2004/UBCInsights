@@ -1,0 +1,16 @@
+{
+	"title": "gt multiple keys",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 90,
+				"sections_pass": 50
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_uuid"]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

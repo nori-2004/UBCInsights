@@ -1,0 +1,750 @@
+{
+	"title": "avg lt 60",
+	"input": {
+		"WHERE": { "LT": { "sections_avg": 60 } },
+		"OPTIONS": { "COLUMNS": ["sections_dept", "sections_avg", "sections_uuid"], "ORDER": "sections_avg" }
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "chem",
+			"sections_avg": 42.5,
+			"sections_uuid": "89306"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 46.52,
+			"sections_uuid": "29776"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 49.95,
+			"sections_uuid": "29777"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 50.13,
+			"sections_uuid": "29791"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 51.04,
+			"sections_uuid": "29796"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 51.49,
+			"sections_uuid": "5169"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 51.5,
+			"sections_uuid": "29768"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 52.86,
+			"sections_uuid": "29800"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 52.92,
+			"sections_uuid": "13754"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 53,
+			"sections_uuid": "31655"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 53.06,
+			"sections_uuid": "47043"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 53.12,
+			"sections_uuid": "68477"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 53.12,
+			"sections_uuid": "68476"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 53.5,
+			"sections_uuid": "34090"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 53.88,
+			"sections_uuid": "47041"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.44,
+			"sections_uuid": "13737"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.5,
+			"sections_uuid": "29793"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.61,
+			"sections_uuid": "29748"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.62,
+			"sections_uuid": "29790"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.64,
+			"sections_uuid": "47039"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.78,
+			"sections_uuid": "68495"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.78,
+			"sections_uuid": "68494"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.82,
+			"sections_uuid": "3808"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 54.96,
+			"sections_uuid": "13738"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.24,
+			"sections_uuid": "13755"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.26,
+			"sections_uuid": "72959"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.3,
+			"sections_uuid": "33975"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 55.31,
+			"sections_uuid": "64830"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 55.31,
+			"sections_uuid": "64829"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.64,
+			"sections_uuid": "5217"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.65,
+			"sections_uuid": "29747"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.74,
+			"sections_uuid": "27277"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.74,
+			"sections_uuid": "3815"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.74,
+			"sections_uuid": "33993"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 55.81,
+			"sections_uuid": "29792"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.05,
+			"sections_uuid": "29801"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 56.2,
+			"sections_uuid": "89252"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.26,
+			"sections_uuid": "31975"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.31,
+			"sections_uuid": "13752"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.34,
+			"sections_uuid": "27250"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.35,
+			"sections_uuid": "29794"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.43,
+			"sections_uuid": "34001"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.6,
+			"sections_uuid": "13769"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.62,
+			"sections_uuid": "47067"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.74,
+			"sections_uuid": "29797"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.76,
+			"sections_uuid": "13785"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.77,
+			"sections_uuid": "47066"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.83,
+			"sections_uuid": "68479"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.83,
+			"sections_uuid": "68478"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 56.89,
+			"sections_uuid": "26809"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 56.89,
+			"sections_uuid": "26808"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.96,
+			"sections_uuid": "23128"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 56.96,
+			"sections_uuid": "23127"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.11,
+			"sections_uuid": "3811"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.12,
+			"sections_uuid": "72992"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 57.25,
+			"sections_uuid": "82093"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.26,
+			"sections_uuid": "29826"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.32,
+			"sections_uuid": "23135"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.33,
+			"sections_uuid": "29827"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.35,
+			"sections_uuid": "89958"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.37,
+			"sections_uuid": "27273"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.56,
+			"sections_uuid": "13766"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.56,
+			"sections_uuid": "5137"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.78,
+			"sections_uuid": "27373"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.78,
+			"sections_uuid": "27372"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.78,
+			"sections_uuid": "90027"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.88,
+			"sections_uuid": "72958"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.93,
+			"sections_uuid": "47069"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 57.98,
+			"sections_uuid": "72993"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.03,
+			"sections_uuid": "89970"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.04,
+			"sections_uuid": "48163"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.04,
+			"sections_uuid": "5168"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.04,
+			"sections_uuid": "47038"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.13,
+			"sections_uuid": "13821"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.13,
+			"sections_uuid": "29765"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.16,
+			"sections_uuid": "47047"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 58.16,
+			"sections_uuid": "98191"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 58.16,
+			"sections_uuid": "98190"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.24,
+			"sections_uuid": "34117"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.24,
+			"sections_uuid": "34116"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.26,
+			"sections_uuid": "29798"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.27,
+			"sections_uuid": "13683"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.28,
+			"sections_uuid": "29828"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.29,
+			"sections_uuid": "94430"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.29,
+			"sections_uuid": "94429"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.32,
+			"sections_uuid": "29766"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.32,
+			"sections_uuid": "29749"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.38,
+			"sections_uuid": "27256"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.39,
+			"sections_uuid": "47065"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.42,
+			"sections_uuid": "34000"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.43,
+			"sections_uuid": "13743"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.45,
+			"sections_uuid": "29778"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.52,
+			"sections_uuid": "29713"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.53,
+			"sections_uuid": "3809"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.6,
+			"sections_uuid": "73020"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.6,
+			"sections_uuid": "13784"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 58.6,
+			"sections_uuid": "89249"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.64,
+			"sections_uuid": "5215"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 58.75,
+			"sections_uuid": "31295"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 58.75,
+			"sections_uuid": "31294"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.8,
+			"sections_uuid": "29795"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.82,
+			"sections_uuid": "13725"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.88,
+			"sections_uuid": "29779"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.89,
+			"sections_uuid": "34093"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.9,
+			"sections_uuid": "96990"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.9,
+			"sections_uuid": "96989"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.96,
+			"sections_uuid": "5218"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.96,
+			"sections_uuid": "47072"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 58.97,
+			"sections_uuid": "5129"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59,
+			"sections_uuid": "90085"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59,
+			"sections_uuid": "82185"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.11,
+			"sections_uuid": "5170"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.13,
+			"sections_uuid": "72962"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.18,
+			"sections_uuid": "47093"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.2,
+			"sections_uuid": "13810"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.32,
+			"sections_uuid": "34031"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.32,
+			"sections_uuid": "3795"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.33,
+			"sections_uuid": "68488"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.33,
+			"sections_uuid": "68487"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.36,
+			"sections_uuid": "82180"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.37,
+			"sections_uuid": "13680"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.39,
+			"sections_uuid": "3813"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.4,
+			"sections_uuid": "13745"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.41,
+			"sections_uuid": "5200"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.45,
+			"sections_uuid": "64787"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.59,
+			"sections_uuid": "31941"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.6,
+			"sections_uuid": "13676"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.64,
+			"sections_uuid": "48155"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.64,
+			"sections_uuid": "48154"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.66,
+			"sections_uuid": "70168"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.66,
+			"sections_uuid": "70167"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.73,
+			"sections_uuid": "94418"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.73,
+			"sections_uuid": "94417"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.74,
+			"sections_uuid": "90034"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.74,
+			"sections_uuid": "96992"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.74,
+			"sections_uuid": "96991"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.78,
+			"sections_uuid": "73045"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.8,
+			"sections_uuid": "47068"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.8,
+			"sections_uuid": "89969"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.8,
+			"sections_uuid": "82181"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.83,
+			"sections_uuid": "54607"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.83,
+			"sections_uuid": "54606"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.83,
+			"sections_uuid": "17904"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.83,
+			"sections_uuid": "17903"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_avg": 59.83,
+			"sections_uuid": "31189"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.85,
+			"sections_uuid": "34002"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.85,
+			"sections_uuid": "27255"
+		},
+		{
+			"sections_dept": "math",
+			"sections_avg": 59.99,
+			"sections_uuid": "5123"
+		}
+	]
+}

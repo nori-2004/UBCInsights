@@ -1,0 +1,125 @@
+{
+	"title": "valid or",
+	"input": {
+		"WHERE": {
+			"OR": [{ "EQ": { "sections_avg": 95 } }, { "EQ": { "sections_avg": 85 } }]
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_id", "sections_avg"],
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"sections_id": "589",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "589",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "510",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "510",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "507",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "507",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "589",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "589",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "521",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "521",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "411",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "411",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "524",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "524",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "435",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "435",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "402",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "402",
+			"sections_avg": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "532",
+			"sections_avg": 95
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "532",
+			"sections_avg": 95
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "589",
+			"sections_avg": 95
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "589",
+			"sections_avg": 95
+		}
+	]
+}

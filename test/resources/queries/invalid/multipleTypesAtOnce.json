@@ -1,0 +1,18 @@
+{
+	"title": "multiple types at once",
+	"input": {
+		"WHERE": {
+			"LT": {
+				"sections_avg": 70
+			},
+			"GT": {
+				"sections_avg": 90
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_uuid"]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

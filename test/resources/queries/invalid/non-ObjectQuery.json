@@ -1,0 +1,6 @@
+{
+	"title": "non-object query",
+	"input": 42,
+	"errorExpected": true,
+	"expected": "InsightError"
+}

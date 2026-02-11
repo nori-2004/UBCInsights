@@ -1,0 +1,15 @@
+{
+	"title": "mixed ids",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_dept": "cpsc"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "other_uuid"]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

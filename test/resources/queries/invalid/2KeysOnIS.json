@@ -1,0 +1,47 @@
+{
+	"title": "2 keys on IS",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"OR": [
+						{
+							"IS": {
+								"sections_dept": "cpsc"
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "math"
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "chem"
+							}
+						}
+					]
+				},
+				{
+					"IS": {
+						"sections_dept": "cpsc",
+						"sections_title": "Intro*"
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_id",
+				"sections_title",
+				"sections_instructor",
+				"sections_year",
+				"sections_avg"
+			],
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

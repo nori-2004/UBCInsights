@@ -1,0 +1,34 @@
+{
+	"title": "IS with number astrix invalid",
+	"errorExpected": true,
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"OR": [
+						{
+							"IS": {
+								"sections_dept": "cpsc"
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "chem"
+							}
+						}
+					]
+				},
+				{
+					"GT": {
+						"sections_avg": "9*"
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_avg"],
+			"ORDER": "sections_avg"
+		}
+	},
+	"expected": "InsightError"
+}

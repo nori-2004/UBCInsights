@@ -1,0 +1,2479 @@
+{
+	"title": "year 2015",
+	"input": {
+		"WHERE": { "EQ": { "sections_year": 2015 } },
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_year", "sections_id", "sections_uuid"],
+			"ORDER": "sections_uuid"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62341"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62342"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62343"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62344"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62345"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62346"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62347"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "62348"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "62350"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "62351"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "62352"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "62353"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "62354"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "62356"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "62357"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "62358"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "62359"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "62360"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "62361"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "213",
+			"sections_uuid": "62363"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "213",
+			"sections_uuid": "62364"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "213",
+			"sections_uuid": "62365"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "62367"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "62368"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "62369"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "62370"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "259",
+			"sections_uuid": "62372"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "261",
+			"sections_uuid": "62374"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "301",
+			"sections_uuid": "62376"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "302",
+			"sections_uuid": "62378"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "303",
+			"sections_uuid": "62380"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "304",
+			"sections_uuid": "62382"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "304",
+			"sections_uuid": "62383"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "310",
+			"sections_uuid": "62385"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "310",
+			"sections_uuid": "62386"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "311",
+			"sections_uuid": "62388"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "312",
+			"sections_uuid": "62390"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "313",
+			"sections_uuid": "62392"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "313",
+			"sections_uuid": "62393"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "314",
+			"sections_uuid": "62395"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "314",
+			"sections_uuid": "62396"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "317",
+			"sections_uuid": "62398"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "317",
+			"sections_uuid": "62399"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "319",
+			"sections_uuid": "62401"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "320",
+			"sections_uuid": "62403"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "320",
+			"sections_uuid": "62404"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "320",
+			"sections_uuid": "62405"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "322",
+			"sections_uuid": "62407"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "322",
+			"sections_uuid": "62408"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "340",
+			"sections_uuid": "62410"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "344",
+			"sections_uuid": "62412"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "404",
+			"sections_uuid": "62414"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "404",
+			"sections_uuid": "62415"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "410",
+			"sections_uuid": "62417"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "411",
+			"sections_uuid": "62419"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "415",
+			"sections_uuid": "62421"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "416",
+			"sections_uuid": "62423"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "418",
+			"sections_uuid": "62425"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "420",
+			"sections_uuid": "62427"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "421",
+			"sections_uuid": "62429"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "422",
+			"sections_uuid": "62431"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "425",
+			"sections_uuid": "62433"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "430",
+			"sections_uuid": "62435"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "444",
+			"sections_uuid": "62437"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "445",
+			"sections_uuid": "62439"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "449",
+			"sections_uuid": "62446"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "490",
+			"sections_uuid": "62448"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "500",
+			"sections_uuid": "62450"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "501",
+			"sections_uuid": "62452"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "502",
+			"sections_uuid": "62454"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "503",
+			"sections_uuid": "62456"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "507",
+			"sections_uuid": "62458"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "509",
+			"sections_uuid": "62460"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "515",
+			"sections_uuid": "62462"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "521",
+			"sections_uuid": "62464"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "522",
+			"sections_uuid": "62466"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "527",
+			"sections_uuid": "62468"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "540",
+			"sections_uuid": "62474"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "543",
+			"sections_uuid": "62476"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "544",
+			"sections_uuid": "62478"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "547",
+			"sections_uuid": "62480"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "589",
+			"sections_uuid": "62485"
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_year": 2015,
+			"sections_id": "589",
+			"sections_uuid": "62486"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "111",
+			"sections_uuid": "89205"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89207"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89208"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89209"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89210"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89211"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89212"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89213"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89214"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89215"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89216"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "89217"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89219"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89220"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89221"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89222"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89223"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89224"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89225"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "123",
+			"sections_uuid": "89226"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "154",
+			"sections_uuid": "89228"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "154",
+			"sections_uuid": "89229"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "154",
+			"sections_uuid": "89230"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "203",
+			"sections_uuid": "89232"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "205",
+			"sections_uuid": "89234"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "205",
+			"sections_uuid": "89235"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "205",
+			"sections_uuid": "89236"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "205",
+			"sections_uuid": "89237"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "205",
+			"sections_uuid": "89238"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "208",
+			"sections_uuid": "89240"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "211",
+			"sections_uuid": "89242"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "211",
+			"sections_uuid": "89243"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "213",
+			"sections_uuid": "89245"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "218",
+			"sections_uuid": "89247"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "233",
+			"sections_uuid": "89249"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "233",
+			"sections_uuid": "89250"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "233",
+			"sections_uuid": "89251"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "233",
+			"sections_uuid": "89252"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "233",
+			"sections_uuid": "89253"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89255"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89256"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89257"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89258"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89259"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89260"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89261"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89262"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89263"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89264"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89265"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89266"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89267"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "235",
+			"sections_uuid": "89268"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "245",
+			"sections_uuid": "89270"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "245",
+			"sections_uuid": "89271"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "245",
+			"sections_uuid": "89272"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "245",
+			"sections_uuid": "89273"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "250",
+			"sections_uuid": "89275"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "251",
+			"sections_uuid": "89277"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "260",
+			"sections_uuid": "89279"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "300",
+			"sections_uuid": "89281"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "301",
+			"sections_uuid": "89283"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "302",
+			"sections_uuid": "89285"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "304",
+			"sections_uuid": "89287"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "305",
+			"sections_uuid": "89289"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "309",
+			"sections_uuid": "89291"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "310",
+			"sections_uuid": "89293"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "311",
+			"sections_uuid": "89295"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "312",
+			"sections_uuid": "89297"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "313",
+			"sections_uuid": "89299"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89301"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89302"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89303"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89304"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89305"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89306"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89307"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89308"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89309"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89310"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89311"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89312"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "315",
+			"sections_uuid": "89313"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "325",
+			"sections_uuid": "89315"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "325",
+			"sections_uuid": "89316"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "325",
+			"sections_uuid": "89317"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "330",
+			"sections_uuid": "89319"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "333",
+			"sections_uuid": "89321"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "89323"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "89324"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "89325"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "89326"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "89327"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "89328"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "341",
+			"sections_uuid": "89330"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "89332"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "89333"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "89334"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "89335"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "89336"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "89337"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "401",
+			"sections_uuid": "89339"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "402",
+			"sections_uuid": "89341"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "403",
+			"sections_uuid": "89343"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "405",
+			"sections_uuid": "89345"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "406",
+			"sections_uuid": "89347"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "410",
+			"sections_uuid": "89349"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "411",
+			"sections_uuid": "89351"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "412",
+			"sections_uuid": "89353"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "413",
+			"sections_uuid": "89355"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "416",
+			"sections_uuid": "89357"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "417",
+			"sections_uuid": "89359"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "418",
+			"sections_uuid": "89361"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "427",
+			"sections_uuid": "89363"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "435",
+			"sections_uuid": "89365"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "449",
+			"sections_uuid": "89371"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "501",
+			"sections_uuid": "89373"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "503",
+			"sections_uuid": "89375"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "514",
+			"sections_uuid": "89377"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "524",
+			"sections_uuid": "89384"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "526",
+			"sections_uuid": "89386"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "527",
+			"sections_uuid": "89388"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "529",
+			"sections_uuid": "89390"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "533",
+			"sections_uuid": "89392"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "534",
+			"sections_uuid": "89394"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "563",
+			"sections_uuid": "89398"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "566",
+			"sections_uuid": "89400"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "569",
+			"sections_uuid": "89402"
+		},
+		{
+			"sections_dept": "chem",
+			"sections_year": 2015,
+			"sections_id": "573",
+			"sections_uuid": "89404"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89952"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89953"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89954"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89955"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89956"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89957"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89958"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "100",
+			"sections_uuid": "89959"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89961"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89962"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89963"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89964"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89965"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89966"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89967"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89968"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89969"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89970"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "101",
+			"sections_uuid": "89971"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89973"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89974"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89975"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89976"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89977"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89978"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89979"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "102",
+			"sections_uuid": "89980"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89982"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89983"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89984"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89985"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89986"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89987"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89988"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "103",
+			"sections_uuid": "89989"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89991"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89992"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89993"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89994"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89995"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89996"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89997"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "104",
+			"sections_uuid": "89998"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90000"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90001"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90002"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90003"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90004"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90005"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90006"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90007"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "105",
+			"sections_uuid": "90008"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "90010"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "90011"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "90012"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "110",
+			"sections_uuid": "90013"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "120",
+			"sections_uuid": "90015"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "121",
+			"sections_uuid": "90017"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "152",
+			"sections_uuid": "90019"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "152",
+			"sections_uuid": "90020"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "152",
+			"sections_uuid": "90021"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "152",
+			"sections_uuid": "90022"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "152",
+			"sections_uuid": "90023"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "180",
+			"sections_uuid": "90025"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "180",
+			"sections_uuid": "90026"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "180",
+			"sections_uuid": "90027"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "184",
+			"sections_uuid": "90029"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "184",
+			"sections_uuid": "90030"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "184",
+			"sections_uuid": "90031"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "184",
+			"sections_uuid": "90032"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "184",
+			"sections_uuid": "90033"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "184",
+			"sections_uuid": "90034"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "190",
+			"sections_uuid": "90036"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90038"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90039"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90040"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90041"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90042"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90043"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90044"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "200",
+			"sections_uuid": "90045"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "210",
+			"sections_uuid": "90047"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "215",
+			"sections_uuid": "90049"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "215",
+			"sections_uuid": "90050"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "215",
+			"sections_uuid": "90051"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "215",
+			"sections_uuid": "90052"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "215",
+			"sections_uuid": "90053"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "215",
+			"sections_uuid": "90054"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "217",
+			"sections_uuid": "90056"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90058"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90059"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90060"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90061"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90062"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90063"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "220",
+			"sections_uuid": "90064"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "90066"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "90067"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "90068"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "90069"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "90070"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "221",
+			"sections_uuid": "90071"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "223",
+			"sections_uuid": "90073"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "226",
+			"sections_uuid": "90075"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "227",
+			"sections_uuid": "90077"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "253",
+			"sections_uuid": "90079"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "253",
+			"sections_uuid": "90080"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "253",
+			"sections_uuid": "90081"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "253",
+			"sections_uuid": "90082"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "253",
+			"sections_uuid": "90083"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "255",
+			"sections_uuid": "90085"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "255",
+			"sections_uuid": "90086"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "255",
+			"sections_uuid": "90087"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "255",
+			"sections_uuid": "90088"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "255",
+			"sections_uuid": "90089"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "255",
+			"sections_uuid": "90090"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "256",
+			"sections_uuid": "90092"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "256",
+			"sections_uuid": "90093"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "256",
+			"sections_uuid": "90094"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "257",
+			"sections_uuid": "90096"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "257",
+			"sections_uuid": "90097"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "257",
+			"sections_uuid": "90098"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "257",
+			"sections_uuid": "90099"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "264",
+			"sections_uuid": "90101"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "264",
+			"sections_uuid": "90102"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "300",
+			"sections_uuid": "90104"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "300",
+			"sections_uuid": "90105"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "300",
+			"sections_uuid": "90106"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "301",
+			"sections_uuid": "90108"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "302",
+			"sections_uuid": "90110"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "302",
+			"sections_uuid": "90111"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "303",
+			"sections_uuid": "90113"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "305",
+			"sections_uuid": "90115"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "307",
+			"sections_uuid": "90117"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "307",
+			"sections_uuid": "90118"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "307",
+			"sections_uuid": "90119"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "308",
+			"sections_uuid": "90121"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "310",
+			"sections_uuid": "90123"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "312",
+			"sections_uuid": "90125"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "313",
+			"sections_uuid": "90127"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "316",
+			"sections_uuid": "90129"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "316",
+			"sections_uuid": "90130"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "316",
+			"sections_uuid": "90131"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "316",
+			"sections_uuid": "90132"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "317",
+			"sections_uuid": "90134"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "317",
+			"sections_uuid": "90135"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "317",
+			"sections_uuid": "90136"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "318",
+			"sections_uuid": "90138"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "320",
+			"sections_uuid": "90140"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "321",
+			"sections_uuid": "90142"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "322",
+			"sections_uuid": "90144"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "323",
+			"sections_uuid": "90146"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "90148"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "335",
+			"sections_uuid": "90149"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "340",
+			"sections_uuid": "90151"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "340",
+			"sections_uuid": "90152"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "340",
+			"sections_uuid": "90153"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "342",
+			"sections_uuid": "90155"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "345",
+			"sections_uuid": "90157"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "360",
+			"sections_uuid": "90159"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "400",
+			"sections_uuid": "90161"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "400",
+			"sections_uuid": "90162"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "401",
+			"sections_uuid": "90164"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "405",
+			"sections_uuid": "90166"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "406",
+			"sections_uuid": "90168"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "414",
+			"sections_uuid": "90170"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "418",
+			"sections_uuid": "90172"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "419",
+			"sections_uuid": "90174"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "420",
+			"sections_uuid": "90176"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "421",
+			"sections_uuid": "90178"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "422",
+			"sections_uuid": "90180"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "423",
+			"sections_uuid": "90182"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "425",
+			"sections_uuid": "90184"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "427",
+			"sections_uuid": "90186"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "440",
+			"sections_uuid": "90188"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "441",
+			"sections_uuid": "90190"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "442",
+			"sections_uuid": "90192"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "444",
+			"sections_uuid": "90194"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "503",
+			"sections_uuid": "90196"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "507",
+			"sections_uuid": "90198"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "508",
+			"sections_uuid": "90200"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "510",
+			"sections_uuid": "90202"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "515",
+			"sections_uuid": "90204"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "516",
+			"sections_uuid": "90206"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "521",
+			"sections_uuid": "90208"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "523",
+			"sections_uuid": "90210"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "527",
+			"sections_uuid": "90212"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "532",
+			"sections_uuid": "90214"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "534",
+			"sections_uuid": "90216"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "539",
+			"sections_uuid": "90218"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "541",
+			"sections_uuid": "90220"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "544",
+			"sections_uuid": "90222"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "545",
+			"sections_uuid": "90224"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "546",
+			"sections_uuid": "90226"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "550",
+			"sections_uuid": "90230"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "551",
+			"sections_uuid": "90232"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "552",
+			"sections_uuid": "90234"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "559",
+			"sections_uuid": "90236"
+		},
+		{
+			"sections_dept": "math",
+			"sections_year": 2015,
+			"sections_id": "562",
+			"sections_uuid": "90238"
+		}
+	]
+}
